@@ -1,0 +1,39 @@
+.not-found {
+  padding-block: var(--space-9);
+}
+
+.not-found__card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: var(--space-8) var(--space-5);
+}
+
+.not-found__code {
+  display: inline-block;
+  margin-bottom: var(--space-3);
+  padding: 0.3rem 0.9rem;
+  font-family: var(--font-mono);
+  font-size: var(--text-lg);
+  font-weight: var(--weight-bold);
+  color: var(--color-teal-700);
+  background-color: var(--color-teal-50);
+  border: 1px solid var(--color-teal-100);
+  border-radius: var(--radius-pill);
+}
+
+.not-found__card p {
+  margin-top: var(--space-3);
+  max-width: 48ch;
+  color: var(--color-text-muted);
+  line-height: var(--leading-relaxed);
+}
+
+.not-found__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-3);
+  margin-top: var(--space-6);
+}

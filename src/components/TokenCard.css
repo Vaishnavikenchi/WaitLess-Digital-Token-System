@@ -1,0 +1,126 @@
+.token-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.token-card__top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-4) var(--space-5);
+  background-color: #fafbfd;
+}
+
+.token-card__label {
+  display: block;
+  font-size: var(--text-xs);
+  font-weight: var(--weight-medium);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--color-text-muted);
+}
+
+.token-card__number {
+  margin-top: 0.15rem;
+  font-family: var(--font-mono);
+  font-size: var(--text-2xl);
+  font-weight: var(--weight-bold);
+  color: var(--color-navy-900);
+  letter-spacing: 0.02em;
+}
+
+.token-card__badges {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: var(--space-1);
+}
+
+.token-card__divider {
+  border-top: 1px dashed var(--color-border-strong);
+}
+
+.token-card__details {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-4);
+  padding: var(--space-4) var(--space-5);
+}
+
+.token-card__business {
+  font-size: var(--text-base);
+  font-weight: var(--weight-semibold);
+}
+
+.token-card__service {
+  margin-top: 0.15rem;
+  font-size: var(--text-sm);
+  color: var(--color-teal-700);
+  font-weight: var(--weight-medium);
+}
+
+.token-card__meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin-top: var(--space-2);
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+}
+
+.token-card__metrics {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  flex-shrink: 0;
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-sm);
+  background-color: var(--color-surface-muted);
+}
+
+.token-card__metric {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: var(--text-xs);
+  color: var(--color-text-secondary);
+}
+
+.token-card__metric svg {
+  color: var(--color-navy-700);
+}
+
+.token-card__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-5);
+  border-top: 1px solid var(--color-border);
+  background-color: var(--color-white);
+}
+
+.token-card__customer {
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+}
+
+.token-card__customer strong {
+  color: var(--color-text-secondary);
+}
+
+@media (max-width: 560px) {
+  .token-card__details {
+    flex-direction: column;
+  }
+
+  .token-card__metrics {
+    width: 100%;
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}

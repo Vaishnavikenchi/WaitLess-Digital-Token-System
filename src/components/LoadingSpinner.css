@@ -1,0 +1,40 @@
+.spinner-wrap {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+  padding: var(--space-5);
+  color: var(--color-text-muted);
+}
+
+.spinner {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 3px solid var(--color-border);
+  border-top-color: var(--color-teal-600);
+  animation: waitless-spin 0.75s linear infinite;
+}
+
+.spinner-wrap--sm .spinner {
+  width: 18px;
+  height: 18px;
+  border-width: 2px;
+}
+
+.spinner-wrap--lg .spinner {
+  width: 40px;
+  height: 40px;
+  border-width: 3.5px;
+}
+
+.spinner__label {
+  font-size: var(--text-sm);
+}
+
+@keyframes waitless-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

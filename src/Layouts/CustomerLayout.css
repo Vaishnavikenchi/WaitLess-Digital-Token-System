@@ -1,0 +1,9 @@
+.customer-layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.customer-layout__main {
+  flex: 1;
+}
